@@ -1,0 +1,9 @@
+{
+  "name": "merge-time-ranges",
+  "version": "1.0.0",
+  "description": "NodeJS module to merge discontinuous time ranges based on threshold",
+  "main": "my-module.js",
+  "type": "commonjs",
+  "author": "Munesh Saini",
+  "license": "MIT"
+}
